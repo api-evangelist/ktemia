@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ktemia provides a travel deals search API that aggregates flights, hotels, car rentals, and real‑estate listings from multiple providers. Users can describe a trip in plain language and receive comparable price data across airlines, agencies, and other sellers. The platform offers a free tier with 100 requests per month and paid plans up to 250,000 requests, plus MCP and SDK access for businesses. It includes AI‑driven copilot assistance to help craft queries and handles pagination, errors, and authentication as documented.
+Ktemia offers a comprehensive travel‑deals search API that aggregates flight, hotel, car‑rental, and real‑estate listings from a wide range of providers. Developers can submit natural‑language trip descriptions and receive structured price comparisons across airlines, agencies, and other sellers. The service includes a free tier with 100 requests per month and scalable paid plans up to 250,000 requests, along with MCP and SDK access for enterprise integration. Built‑in AI copilot assistance helps craft queries, while the API handles pagination, error reporting, and authentication as documented in the developer portal.
 
 **Areas:** Travel · API · Search · Flights · Hotels · Cars · RealEstate
 
@@ -100,12 +100,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Ktemia API Rules](https://apis.io/rules/ktemia/ktemia-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Ktemia Authentication](https://apis.io/security/ktemia/ktemia-authentication/)
 - [Ktemia Domain Security](https://apis.io/security/ktemia/ktemia-domain-security/)
+- [Ktemia Vulnerability Disclosure](https://apis.io/security/ktemia/ktemia-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -121,25 +122,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.ktemia.com/docs/api/)
 - [Getting started](https://www.ktemia.com/docs/getting-started/)
 - [Pricing](https://www.ktemia.com/pricing/)
+- [Sign up](https://app.ktemia.com)
+- [Changelog](https://www.ktemia.com/docs/changelog/)
 - [Blog](https://www.ktemia.com/blog/)
+- [Security](https://www.ktemia.com/.well-known/security.txt)
 - [Terms of service](https://www.ktemia.com/terms/)
 - [Privacy policy](https://www.ktemia.com/privacy/)
 - [GitHub](https://github.com/Ktemiaa)
 
 ## API Evangelist rating
 
-**Kin Score 50.2** — developing · rubric 0.27.0 · scored 2026-11-12
+**Kin Score 64.4** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 51.4 |
+| Discoverability | 83.3 |
+| Contract quality | 54.7 |
 | Contract governance | 79.1 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 35.7 |
-| Access clarity | 60.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 75.5 |
+| Access clarity | 59.1 |
 
-**Agent readiness 20.3** — agent-aware
+**Agent readiness 43.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,26 +151,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ktemia/](https://apis.io/providers/ktemia/).
 
